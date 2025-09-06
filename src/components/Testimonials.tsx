@@ -31,7 +31,7 @@ const Testimonials = () => {
   ];
 
   return (
-    <section id="testimonials" className="py-16 lg:py-24 bg-gradient-to-br from-background to-secondary/20">
+    <section id="testimonials" className="py-16 lg:py-24 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
@@ -50,12 +50,12 @@ const Testimonials = () => {
           {testimonials.map((testimonial, index) => (
             <Card 
               key={index} 
-              className="group hover:shadow-card transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:-translate-y-1 relative overflow-hidden"
+              className="group hover:shadow-hover transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:-translate-y-1 relative overflow-hidden"
             >
               <CardContent className="p-8">
                 {/* Quote Icon */}
                 <div className="absolute top-6 right-6 opacity-10">
-                  <Quote className="w-16 h-16 text-primary" />
+                  <Quote className="w-16 h-16 text-dental-blue" />
                 </div>
                 
                 {/* Stars */}
@@ -63,7 +63,7 @@ const Testimonials = () => {
                   {[...Array(testimonial.rating)].map((_, i) => (
                     <Star 
                       key={i} 
-                      className="w-5 h-5 text-dental-green fill-current" 
+                      className="w-5 h-5 text-dental-warm fill-current" 
                     />
                   ))}
                 </div>
@@ -75,7 +75,7 @@ const Testimonials = () => {
                 
                 {/* Patient Info */}
                 <div className="flex items-center">
-                  <div className="w-12 h-12 rounded-full overflow-hidden mr-4 ring-2 ring-dental-green/20">
+                  <div className="w-12 h-12 rounded-full overflow-hidden mr-4 ring-2 ring-dental-teal/20">
                     <img
                       src={testimonial.image}
                       alt={testimonial.name}
@@ -98,9 +98,9 @@ const Testimonials = () => {
 
         {/* Call to Action */}
         <div className="text-center mt-12">
-          <div className="inline-flex flex-col items-center bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-card max-w-md mx-auto">
+          <div className="inline-flex flex-col items-center bg-gradient-soft rounded-2xl p-8 shadow-card max-w-md mx-auto">
             <div className="flex items-center mb-4">
-              <div className="flex text-dental-green mr-3">
+              <div className="flex text-dental-warm mr-3">
                 {[...Array(5)].map((_, i) => (
                   <Star key={i} className="w-5 h-5 fill-current" />
                 ))}
@@ -110,7 +110,7 @@ const Testimonials = () => {
             <p className="text-dental-gray mb-4">
               Based on 500+ patient reviews
             </p>
-            <button className="text-primary font-semibold hover:text-primary/80 transition-colors duration-300">
+            <button className="bg-gradient-to-r from-dental-blue to-dental-teal hover:from-dental-blue-dark hover:to-dental-teal-dark text-white font-semibold px-6 py-2 rounded-lg transition-all duration-300 hover:shadow-hover">
               Read all reviews →
             </button>
           </div>

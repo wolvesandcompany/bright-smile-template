@@ -4,6 +4,7 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { Card, CardContent } from '@/components/ui/card';
 import { MapPin, Phone, Mail, Clock, Send } from 'lucide-react';
+import Map from './Map';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -27,7 +28,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="py-16 lg:py-24 bg-secondary/30">
+    <section id="contact" className="py-16 lg:py-24 bg-gradient-soft">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
@@ -118,7 +119,7 @@ const Contact = () => {
                 
                 <Button 
                   type="submit" 
-                  className="w-full bg-gradient-accent hover:shadow-button transition-all duration-300 text-white font-semibold py-3 group"
+                  className="w-full bg-gradient-to-r from-dental-blue to-dental-teal hover:from-dental-blue-dark hover:to-dental-teal-dark hover:shadow-hover transition-all duration-300 text-white font-semibold py-3 group"
                 >
                   Send Message
                   <Send className="ml-2 w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
@@ -127,7 +128,7 @@ const Contact = () => {
             </CardContent>
           </Card>
 
-          {/* Contact Information */}
+          {/* Contact Information & Map */}
           <div className="space-y-8">
             <Card className="bg-white/90 backdrop-blur-sm border-0 shadow-card">
               <CardContent className="p-8">
@@ -137,7 +138,7 @@ const Contact = () => {
                 
                 <div className="space-y-6">
                   <div className="flex items-start">
-                    <div className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                    <div className="w-12 h-12 bg-gradient-to-r from-dental-teal to-dental-green rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <MapPin className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -151,7 +152,7 @@ const Contact = () => {
                   </div>
                   
                   <div className="flex items-start">
-                    <div className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                    <div className="w-12 h-12 bg-gradient-to-r from-dental-teal to-dental-green rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <Phone className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -168,7 +169,7 @@ const Contact = () => {
                   </div>
                   
                   <div className="flex items-start">
-                    <div className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                    <div className="w-12 h-12 bg-gradient-to-r from-dental-teal to-dental-green rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <Mail className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -182,7 +183,7 @@ const Contact = () => {
                   </div>
                   
                   <div className="flex items-start">
-                    <div className="w-12 h-12 bg-gradient-accent rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                    <div className="w-12 h-12 bg-gradient-to-r from-dental-teal to-dental-green rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                       <Clock className="w-6 h-6 text-white" />
                     </div>
                     <div>
@@ -198,18 +199,8 @@ const Contact = () => {
               </CardContent>
             </Card>
             
-            {/* Map Placeholder */}
-            <Card className="bg-white/90 backdrop-blur-sm border-0 shadow-card">
-              <CardContent className="p-0">
-                <div className="h-64 bg-gradient-to-br from-dental-blue-light/20 to-dental-green/10 rounded-lg flex items-center justify-center">
-                  <div className="text-center">
-                    <MapPin className="w-12 h-12 text-primary mx-auto mb-4" />
-                    <p className="text-dental-gray font-medium">Interactive Map</p>
-                    <p className="text-sm text-dental-gray mt-1">Coming Soon</p>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
+            {/* Interactive Map */}
+            <Map />
           </div>
         </div>
       </div>

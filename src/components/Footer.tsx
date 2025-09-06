@@ -24,7 +24,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer className="bg-primary text-white">
+    <footer className="bg-gradient-primary text-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Brand Section */}
@@ -32,13 +32,13 @@ const Footer = () => {
             <h3 className="text-2xl md:text-3xl font-bold mb-4">
               Smile Harmony Dental
             </h3>
-            <p className="text-white/80 leading-relaxed mb-6 max-w-md">
+            <p className="text-white/90 leading-relaxed mb-6 max-w-md">
               Providing exceptional dental care with a gentle touch. Your smile is our passion, 
               and your comfort is our priority.
             </p>
             
             {/* Contact Info */}
-            <div className="space-y-2 text-white/80">
+            <div className="space-y-2 text-white/90">
               <p>📍 123 Smile Avenue, Harmony District, NY 10001</p>
               <p>📞 (555) 123-4567</p>
               <p>✉️ info@smileharmonydental.com</p>
@@ -53,7 +53,7 @@ const Footer = () => {
                 <li key={index}>
                   <a 
                     href={link.href} 
-                    className="text-white/80 hover:text-white transition-colors duration-300"
+                    className="text-white/90 hover:text-white transition-colors duration-300"
                   >
                     {link.label}
                   </a>
@@ -67,7 +67,7 @@ const Footer = () => {
             <h4 className="text-lg font-semibold mb-4">Our Services</h4>
             <ul className="space-y-2">
               {services.map((service, index) => (
-                <li key={index} className="text-white/80">
+                <li key={index} className="text-white/90">
                   {service}
                 </li>
               ))}
@@ -80,7 +80,7 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="mb-6 md:mb-0">
               <h5 className="font-semibold mb-3">Office Hours</h5>
-              <div className="text-white/80 text-sm space-y-1">
+              <div className="text-white/90 text-sm space-y-1">
                 <p>Mon - Fri: 8:00 AM - 6:00 PM</p>
                 <p>Saturday: 9:00 AM - 4:00 PM</p>
                 <p>Sunday: Emergency Only</p>
@@ -88,7 +88,7 @@ const Footer = () => {
             </div>
             
             <div className="text-center">
-              <p className="text-white/80 mb-4">Follow us on social media</p>
+              <p className="text-white/90 mb-4">Follow us on social media</p>
               <div className="flex space-x-4 justify-center">
                 {socialLinks.map((social, index) => {
                   const IconComponent = social.icon;
@@ -97,7 +97,7 @@ const Footer = () => {
                       key={index}
                       href={social.href}
                       aria-label={social.label}
-                      className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-colors duration-300"
+                      className="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center hover:bg-white/30 transition-colors duration-300"
                     >
                       <IconComponent className="w-5 h-5" />
                     </a>
@@ -110,9 +110,9 @@ const Footer = () => {
         
         {/* Copyright */}
         <div className="mt-8 pt-8 border-t border-white/20 text-center">
-          <p className="text-white/80 flex items-center justify-center">
+          <p className="text-white/90 flex items-center justify-center">
             © {new Date().getFullYear()} Smile Harmony Dental. Made with{' '}
-            <Heart className="w-4 h-4 mx-1 text-red-400 fill-current" />
+            <Heart className="w-4 h-4 mx-1 text-dental-warm-light fill-current" />
             for beautiful smiles.
           </p>
         </div>

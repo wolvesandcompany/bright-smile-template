@@ -42,7 +42,7 @@ const Header = () => {
               <Phone className="w-4 h-4 mr-2" />
               <span className="text-sm font-medium">(555) 123-4567</span>
             </div>
-            <Button className="bg-gradient-accent hover:shadow-button transition-all duration-300 text-white font-semibold px-6">
+            <Button className="bg-gradient-to-r from-dental-blue to-dental-teal hover:from-dental-blue-dark hover:to-dental-teal-dark hover:shadow-hover transition-all duration-300 text-white font-semibold px-6 py-2">
               Book Appointment
             </Button>
           </div>
@@ -94,7 +94,7 @@ const Header = () => {
                 <Phone className="w-4 h-4 mr-2" />
                 <span className="text-sm font-medium">(555) 123-4567</span>
               </div>
-              <Button className="bg-gradient-accent hover:shadow-button transition-all duration-300 text-white font-semibold w-full">
+              <Button className="bg-gradient-to-r from-dental-blue to-dental-teal hover:from-dental-blue-dark hover:to-dental-teal-dark hover:shadow-hover transition-all duration-300 text-white font-semibold w-full py-2">
                 Book Appointment
               </Button>
             </div>

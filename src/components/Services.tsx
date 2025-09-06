@@ -8,30 +8,34 @@ const Services = () => {
       icon: Smile,
       title: 'Cosmetic Dentistry',
       description: 'Transform your smile with veneers, whitening, and aesthetic treatments that boost your confidence.',
-      features: ['Teeth Whitening', 'Veneers', 'Smile Makeover', 'Bonding']
+      features: ['Teeth Whitening', 'Veneers', 'Smile Makeover', 'Bonding'],
+      gradient: 'from-dental-blue to-dental-teal'
     },
     {
       icon: Heart,
       title: 'General Dentistry',
       description: 'Comprehensive oral health care including cleanings, fillings, and preventive treatments.',
-      features: ['Regular Cleanings', 'Fillings', 'Crowns', 'Root Canal']
+      features: ['Regular Cleanings', 'Fillings', 'Crowns', 'Root Canal'],
+      gradient: 'from-dental-teal to-dental-green'
     },
     {
       icon: Zap,
       title: 'Orthodontics',
       description: 'Straighten your teeth with traditional braces or modern Invisalign clear aligners.',
-      features: ['Traditional Braces', 'Invisalign', 'Retainers', 'Bite Correction']
+      features: ['Traditional Braces', 'Invisalign', 'Retainers', 'Bite Correction'],
+      gradient: 'from-dental-green to-dental-warm'
     },
     {
       icon: Clock,
       title: 'Emergency Care',
       description: '24/7 emergency dental services for urgent dental needs and pain relief.',
-      features: ['24/7 Availability', 'Pain Relief', 'Urgent Repairs', 'Same-day Service']
+      features: ['24/7 Availability', 'Pain Relief', 'Urgent Repairs', 'Same-day Service'],
+      gradient: 'from-dental-warm to-dental-blue'
     }
   ];
 
   return (
-    <section id="services" className="py-16 lg:py-24 bg-secondary/30">
+    <section id="services" className="py-16 lg:py-24 bg-gradient-soft">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-foreground mb-6">
@@ -52,11 +56,11 @@ const Services = () => {
             return (
               <Card 
                 key={index} 
-                className="group hover:shadow-card transition-all duration-300 border-0 bg-white/80 backdrop-blur-sm hover:-translate-y-2"
+                className="group hover:shadow-hover transition-all duration-300 border-0 bg-white/90 backdrop-blur-sm hover:-translate-y-2"
               >
                 <CardContent className="p-8">
                   <div className="mb-6">
-                    <div className="w-16 h-16 bg-gradient-accent rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                    <div className={`w-16 h-16 bg-gradient-to-r ${service.gradient} rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                       <IconComponent className="w-8 h-8 text-white" />
                     </div>
                     <h3 className="text-xl font-bold text-foreground mb-3">
@@ -70,7 +74,7 @@ const Services = () => {
                   <div className="space-y-2">
                     {service.features.map((feature, featureIndex) => (
                       <div key={featureIndex} className="flex items-center text-sm">
-                        <div className="w-2 h-2 bg-primary rounded-full mr-3"></div>
+                        <div className="w-2 h-2 bg-gradient-to-r from-dental-blue to-dental-teal rounded-full mr-3"></div>
                         <span className="text-dental-gray">{feature}</span>
                       </div>
                     ))}
@@ -82,9 +86,9 @@ const Services = () => {
         </div>
 
         <div className="text-center mt-12">
-          <div className="inline-flex items-center bg-white rounded-full px-6 py-3 shadow-soft">
+          <div className="inline-flex items-center bg-white/90 backdrop-blur-sm rounded-full px-6 py-3 shadow-card">
             <span className="text-dental-gray mr-2">Need a custom treatment plan?</span>
-            <button className="text-primary font-semibold hover:text-primary/80 transition-colors duration-300">
+            <button className="bg-gradient-to-r from-dental-blue to-dental-teal hover:from-dental-blue-dark hover:to-dental-teal-dark text-white font-semibold px-4 py-2 rounded-lg transition-all duration-300 hover:shadow-hover">
               Contact us →
             </button>
           </div>

@@ -56,10 +56,18 @@ export default {
 					blue: 'hsl(var(--dental-blue))',
 					'blue-light': 'hsl(var(--dental-blue-light))',
 					'blue-dark': 'hsl(var(--dental-blue-dark))',
+					teal: 'hsl(var(--dental-teal))',
+					'teal-light': 'hsl(var(--dental-teal-light))',
+					'teal-dark': 'hsl(var(--dental-teal-dark))',
 					green: 'hsl(var(--dental-green))',
+					'green-light': 'hsl(var(--dental-green-light))',
 					'green-dark': 'hsl(var(--dental-green-dark))',
 					gray: 'hsl(var(--dental-gray))',
-					'gray-light': 'hsl(var(--dental-gray-light))'
+					'gray-light': 'hsl(var(--dental-gray-light))',
+					'gray-medium': 'hsl(var(--dental-gray-medium))',
+					warm: 'hsl(var(--dental-warm))',
+					'warm-light': 'hsl(var(--dental-warm-light))',
+					'warm-dark': 'hsl(var(--dental-warm-dark))'
 				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
@@ -75,12 +83,15 @@ export default {
 			backgroundImage: {
 				'gradient-primary': 'var(--gradient-primary)',
 				'gradient-accent': 'var(--gradient-accent)',
-				'gradient-hero': 'var(--gradient-hero)'
+				'gradient-hero': 'var(--gradient-hero)',
+				'gradient-warm': 'var(--gradient-warm)',
+				'gradient-soft': 'var(--gradient-soft)'
 			},
 			boxShadow: {
 				'soft': 'var(--shadow-soft)',
 				'card': 'var(--shadow-card)',
-				'button': 'var(--shadow-button)'
+				'button': 'var(--shadow-button)',
+				'hover': 'var(--shadow-hover)'
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
